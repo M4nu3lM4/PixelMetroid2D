@@ -77,7 +77,7 @@ public class MovimientoJugador : MonoBehaviour
 
     [Header("Audio")]
     [SerializeField] private AudioClip saltoSonido;
-    [SerializeField] private AudioClip vidasSonido;
+    [SerializeField] private AudioClip golpesSonido;
     private AudioSource efectoSonido;
 
     // Awake se ejecuta al crear el objeto, antes de Start: aquí se cogen las referencias a los componentes
@@ -89,7 +89,13 @@ public class MovimientoJugador : MonoBehaviour
 
         animador = GetComponent<Animator>();
 
-        
+        efectoSonido = GetComponent<AudioSource>();
+        if (efectoSonido == null)
+        {
+            efectoSonido = gameObject.AddComponent<AudioSource>();
+        }
+
+
 
     }
 
@@ -266,8 +272,8 @@ public class MovimientoJugador : MonoBehaviour
         {
             fisica.AddForce(Vector2.up * fuerzaImpulso, ForceMode2D.Impulse);
 
-            //if (saltoSonido != null)
-                //efectoSonido.PlayOneShot(saltoSonido);
+            if (saltoSonido != null)
+                efectoSonido.PlayOneShot(saltoSonido);
         }
         // El salto ya se ha aplicado
         saltoPendiente = false;
@@ -321,6 +327,13 @@ public class MovimientoJugador : MonoBehaviour
 
         hud.setVidas(vidas);
 
+
+        // Sonido de perder una vida
+        if (golpesSonido != null && efectoSonido != null)
+        {
+            efectoSonido.PlayOneShot(golpesSonido);
+        }
+
         // Feedback visual del daño: el sprite se pone azul
         if (renderizador != null)
         {
@@ -336,8 +349,7 @@ public class MovimientoJugador : MonoBehaviour
         }
         // Tras segundosInvulnerable segundos vuelve a ser vulnerable
         Invoke(nameof(HacerVulnerable), segundosInvulnerable);
-        //if (saltoSonido != null)
-        //efectoSonido.PlayOneShot(saltoSonido);
+        
 
     }
 
@@ -382,5 +394,13 @@ public class MovimientoJugador : MonoBehaviour
         
             spawnPoint = nuevoPunto;
         
+    }
+
+    //rebota al aplastar a un enemigo.
+
+    public void RebotarJugador()
+    {
+        fisica.linearVelocity = new Vector2(fisica.linearVelocity.x,0);
+        fisica.AddForce(Vector2.up * fuerzaImpulso, ForceMode2D.Impulse);
     }
 }

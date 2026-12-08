@@ -10,12 +10,15 @@ public class ControlEnemigo : MonoBehaviour
 
     private bool movimientoHaciaArriba = true;
 
+    private Collider2D colisionador;
+
     [SerializeField] private float tolerancia = 0.01f;
     private Rigidbody2D fisica;
 
     private void Awake()
     {
         fisica = GetComponent<Rigidbody2D>();
+        colisionador = GetComponent<Collider2D>();
     }
 
 
@@ -74,12 +77,17 @@ public class ControlEnemigo : MonoBehaviour
 
         if(colision.gameObject.TryGetComponent(out MovimientoJugador jugador))
         {
-            //jugador.ReaparecerJugador();
-            jugador.QuitarVidas();
-        }
-        else
-        {
-            Debug.LogError("El objeto Player necesita ControlJugador en la raiz");
+            //Si los pies del jugador estan encima del enemigo, lo ha aplastado
+            if (colision.collider.bounds.min.y > colisionador.bounds.max.y - 0.2f)
+            {
+                jugador.RebotarJugador();
+                Destroy(gameObject);
+            }
+            else
+            {
+                //Esta parte es para por si choca con el enemigo de forma lateral
+                jugador.QuitarVidas();
+            }
         }
 
     }

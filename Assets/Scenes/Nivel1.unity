@@ -1804,7 +1804,7 @@ MonoBehaviour:
   tiempoLimiteNivel: 240
   canvasInterfaz: {fileID: 952780254}
   saltoSonido: {fileID: 8300000, guid: bcbaaabcca09fe04fba3401dfa34a33a, type: 3}
-  vidasSonido: {fileID: 8300000, guid: 78aad232bdf51a048ab532afbb9e5efc, type: 3}
+  golpesSonido: {fileID: 8300000, guid: 707b6eccb96e60a4fbee6cb7181600f6, type: 3}
 --- !u!95 &34234630
 Animator:
   serializedVersion: 7
@@ -12709,7 +12709,7 @@ MonoBehaviour:
   tiempoLimiteNivel: 100
   canvasInterfaz: {fileID: 0}
   saltoSonido: {fileID: 0}
-  vidasSonido: {fileID: 0}
+  golpesSonido: {fileID: 0}
 --- !u!114 &1573183032
 MonoBehaviour:
   m_ObjectHideFlags: 0
