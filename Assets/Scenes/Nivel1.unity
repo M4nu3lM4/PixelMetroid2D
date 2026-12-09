@@ -8092,7 +8092,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 530430970}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Platforma
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8572,7 +8572,8 @@ GameObject:
   - component: {fileID: 702216660}
   - component: {fileID: 702216659}
   - component: {fileID: 702216658}
-  m_Layer: 0
+  - component: {fileID: 702216661}
+  m_Layer: 6
   m_Name: PlataformaCae
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8727,6 +8728,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &702216661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 702216656}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5f601ceb0123164faef404ddb69b673, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlataformasDerrumban
+  tiempoEspera: 0.2
+  velocidadCaida: 10
 --- !u!1 &719372730
 GameObject:
   m_ObjectHideFlags: 0
@@ -11482,15 +11497,15 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: ca9545af5bf386c4685623be5db99a7b, type: 3}
+  m_Resource: {fileID: 8300000, guid: 8fb29bc721bdedb41b8bc244e5f70748, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.817
   m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 154
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
