@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: 2d94241407c7cec4290cbeab202e501b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5367124754503747944
+    second: Plataforma de tierra pixelada_0
+  - first:
+      213: 4641765096235837891
+    second: Plataforma de tierra pixelada_1
+  - first:
+      213: -6146597815743746442
+    second: Plataforma de tierra pixelada_2
+  - first:
+      213: 374759160154786271
+    second: Plataforma de tierra pixelada_3
+  - first:
+      213: -8185228450250366669
+    second: Plataforma de tierra pixelada_4
+  - first:
+      213: -2235702518518645746
+    second: Plataforma de tierra pixelada_5
+  - first:
+      213: -5885199360910361964
+    second: Plataforma de tierra pixelada_6
+  - first:
+      213: 6642016300225147958
+    second: Plataforma de tierra pixelada_7
+  - first:
+      213: 7524991450692078126
+    second: Plataforma de tierra pixelada_8
+  - first:
+      213: 2147085790265478490
+    second: Plataforma de tierra pixelada_9
+  - first:
+      213: -3356179012689969735
+    second: Plataforma de tierra pixelada_10
+  - first:
+      213: -8818045279802201716
+    second: Plataforma de tierra pixelada_11
+  - first:
+      213: -6548367485034392244
+    second: Plataforma de tierra pixelada_12
+  - first:
+      213: 5896320632001713896
+    second: Plataforma de tierra pixelada_13
+  - first:
+      213: 7876896914774403880
+    second: Plataforma de tierra pixelada_14
+  - first:
+      213: 363514446620107336
+    second: Plataforma de tierra pixelada_15
+  - first:
+      213: 4023264957612857098
+    second: Plataforma de tierra pixelada_16
+  - first:
+      213: -430872006842245790
+    second: Plataforma de tierra pixelada_17
+  - first:
+      213: -4930209758370907429
+    second: Plataforma de tierra pixelada_18
+  - first:
+      213: 5178375786416405836
+    second: Plataforma de tierra pixelada_19
+  - first:
+      213: -6701018987505426271
+    second: Plataforma de tierra pixelada_20
+  - first:
+      213: 6093526559734749793
+    second: Plataforma de tierra pixelada_21
+  - first:
+      213: 6898664654915590205
+    second: Plataforma de tierra pixelada_22
+  - first:
+      213: 8649161945287304254
+    second: Plataforma de tierra pixelada_23
+  - first:
+      213: 4013607322687788010
+    second: Plataforma de tierra pixelada_24
+  - first:
+      213: 1568355792432949002
+    second: Plataforma de tierra pixelada_25
+  - first:
+      213: 8734736769793173957
+    second: Plataforma de tierra pixelada_26
+  - first:
+      213: 7326929665116409858
+    second: Plataforma de tierra pixelada_27
+  - first:
+      213: 7275225555639867246
+    second: Plataforma de tierra pixelada_28
+  - first:
+      213: 2544237467085092440
+    second: Plataforma de tierra pixelada_29
+  - first:
+      213: 60972954690137036
+    second: Plataforma de tierra pixelada_30
+  - first:
+      213: -5598912230144596655
+    second: Plataforma de tierra pixelada_31
+  - first:
+      213: -6449781188333040805
+    second: Plataforma de tierra pixelada_32
+  - first:
+      213: 4075005661734314443
+    second: Plataforma de tierra pixelada_33
+  - first:
+      213: -5160683104506600838
+    second: Plataforma de tierra pixelada_34
+  - first:
+      213: -2792315925056047255
+    second: Plataforma de tierra pixelada_35
+  - first:
+      213: 2959240217667021804
+    second: Plataforma de tierra pixelada_36
+  - first:
+      213: 5388915648320302726
+    second: Plataforma de tierra pixelada_37
+  - first:
+      213: 7034006750098216567
+    second: Plataforma de tierra pixelada_38
+  - first:
+      213: -8100216318412683783
+    second: Plataforma de tierra pixelada_39
+  - first:
+      213: -5904667042853097470
+    second: Plataforma de tierra pixelada_40
+  - first:
+      213: -7432682066486828986
+    second: Plataforma de tierra pixelada_41
+  - first:
+      213: -7546711814125764122
+    second: Plataforma de tierra pixelada_42
+  - first:
+      213: -7902599714800975968
+    second: Plataforma de tierra pixelada_43
+  - first:
+      213: -4770758440916086781
+    second: Plataforma de tierra pixelada_44
+  - first:
+      213: -8829111500109088941
+    second: Plataforma de tierra pixelada_45
+  - first:
+      213: -2693532840907312353
+    second: Plataforma de tierra pixelada_46
+  - first:
+      213: 6619276019837661481
+    second: Plataforma de tierra pixelada_47
+  - first:
+      213: -7659003316116566392
+    second: Plataforma de tierra pixelada_48
+  - first:
+      213: -7315428894609844675
+    second: Plataforma de tierra pixelada_49
+  - first:
+      213: 8313624282249322658
+    second: Plataforma de tierra pixelada_50
+  - first:
+      213: -1034551234681964803
+    second: Plataforma de tierra pixelada_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 23
+        width: 1596
+        height: 810
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8963996d8742485b0800000000000000
+      internalID: -5367124754503747944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_1
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 797
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9a1fb03ccda6040800000000000000
+      internalID: 4641765096235837891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_2
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 759
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ee6674ad5e2baa0800000000000000
+      internalID: -6146597815743746442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_3
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 684
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd989597879633500800000000000000
+      internalID: 374759160154786271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_4
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 707
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331e769771a386e80800000000000000
+      internalID: -8185228450250366669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_5
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 707
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cff38976039f0e0800000000000000
+      internalID: -2235702518518645746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_6
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 717
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49af494cc52935ea0800000000000000
+      internalID: -5885199360910361964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_7
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 694
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634364752ae2d2c50800000000000000
+      internalID: 6642016300225147958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_8
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 691
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a4a54fad32e6860800000000000000
+      internalID: 7524991450692078126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_9
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 698
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d0017862bfbcd10800000000000000
+      internalID: 2147085790265478490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_10
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 691
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd3ef148f47c61d0800000000000000
+      internalID: -3356179012689969735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_11
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 676
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89641cb98200a580800000000000000
+      internalID: -8818045279802201716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_12
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 690
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c459ec397768f15a0800000000000000
+      internalID: -6548367485034392244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_13
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 690
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6d440ff50f3d150800000000000000
+      internalID: 5896320632001713896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_14
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 692
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82baf79a20c505d60800000000000000
+      internalID: 7876896914774403880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_15
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 674
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842a38596767b0500800000000000000
+      internalID: 363514446620107336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_16
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 662
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a079acba92285d730800000000000000
+      internalID: 4023264957612857098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_17
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 684
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d1280513c350af0800000000000000
+      internalID: -430872006842245790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_18
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 678
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda332c9850649bb0800000000000000
+      internalID: -4930209758370907429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_19
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 678
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d75de67594dd740800000000000000
+      internalID: 5178375786416405836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_20
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 656
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a067900cb23103a0800000000000000
+      internalID: -6701018987505426271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_21
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 665
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ad5660f1e809450800000000000000
+      internalID: 6093526559734749793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_22
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 660
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3859c4f3fafcbf50800000000000000
+      internalID: 6898664654915590205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_23
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 674
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e342da9c6fef70870800000000000000
+      internalID: 8649161945287304254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_24
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 668
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae356b0589233b730800000000000000
+      internalID: 4013607322687788010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_25
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 672
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a076461a84be3c510800000000000000
+      internalID: 1568355792432949002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_26
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 666
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9a01240d4083970800000000000000
+      internalID: 8734736769793173957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_27
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 660
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200198fe5bb7ea560800000000000000
+      internalID: 7326929665116409858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_28
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 671
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6712c8d81bc6f460800000000000000
+      internalID: 7275225555639867246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_29
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 660
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856b8d11f72fe4320800000000000000
+      internalID: 2544237467085092440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_30
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 646
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb2639449e98d000800000000000000
+      internalID: 60972954690137036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_31
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 662
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15524a1bdfaac42b0800000000000000
+      internalID: -5598912230144596655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_32
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 652
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b896e7e26cd76a0800000000000000
+      internalID: -6449781188333040805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_33
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 648
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1216d1f045d8830800000000000000
+      internalID: 4075005661734314443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_34
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 648
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7226851f029168b0800000000000000
+      internalID: -5160683104506600838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_35
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 652
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9673e52e573bf39d0800000000000000
+      internalID: -2792315925056047255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_36
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 652
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceba71b9c45511920800000000000000
+      internalID: 2959240217667021804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_37
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 596
+        width: 34
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68eecaefa3649ca40800000000000000
+      internalID: 5388915648320302726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_38
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 640
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776dd471fdfcd9160800000000000000
+      internalID: 7034006750098216567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_39
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 633
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f58039dc20469f80800000000000000
+      internalID: -8100216318412683783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_40
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 638
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200f8c9db986e0ea0800000000000000
+      internalID: -5904667042853097470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_41
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 642
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640e2a26a0fc9d890800000000000000
+      internalID: -7432682066486828986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_42
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 630
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e14ac8d691b44790800000000000000
+      internalID: -7546711814125764122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_43
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 639
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af3f2ddd63545290800000000000000
+      internalID: -7902599714800975968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_44
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 636
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300100c797cdacdb0800000000000000
+      internalID: -4770758440916086781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_45
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 630
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3577ea98ed1b87580800000000000000
+      internalID: -8829111500109088941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_46
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 628
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13fed2f626ae9ad0800000000000000
+      internalID: -2693532840907312353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_47
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 392
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9217fa838746cdb50800000000000000
+      internalID: 6619276019837661481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_48
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 385
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e45592011c5b590800000000000000
+      internalID: -7659003316116566392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_49
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 118
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36d62ddd206a7a90800000000000000
+      internalID: -7315428894609844675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_50
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 65
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0688bbc3def5370800000000000000
+      internalID: 8313624282249322658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de tierra pixelada_51
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6f6d2222984a1f0800000000000000
+      internalID: -1034551234681964803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Plataforma de tierra pixelada_0: -5367124754503747944
+      Plataforma de tierra pixelada_1: 4641765096235837891
+      Plataforma de tierra pixelada_10: -3356179012689969735
+      Plataforma de tierra pixelada_11: -8818045279802201716
+      Plataforma de tierra pixelada_12: -6548367485034392244
+      Plataforma de tierra pixelada_13: 5896320632001713896
+      Plataforma de tierra pixelada_14: 7876896914774403880
+      Plataforma de tierra pixelada_15: 363514446620107336
+      Plataforma de tierra pixelada_16: 4023264957612857098
+      Plataforma de tierra pixelada_17: -430872006842245790
+      Plataforma de tierra pixelada_18: -4930209758370907429
+      Plataforma de tierra pixelada_19: 5178375786416405836
+      Plataforma de tierra pixelada_2: -6146597815743746442
+      Plataforma de tierra pixelada_20: -6701018987505426271
+      Plataforma de tierra pixelada_21: 6093526559734749793
+      Plataforma de tierra pixelada_22: 6898664654915590205
+      Plataforma de tierra pixelada_23: 8649161945287304254
+      Plataforma de tierra pixelada_24: 4013607322687788010
+      Plataforma de tierra pixelada_25: 1568355792432949002
+      Plataforma de tierra pixelada_26: 8734736769793173957
+      Plataforma de tierra pixelada_27: 7326929665116409858
+      Plataforma de tierra pixelada_28: 7275225555639867246
+      Plataforma de tierra pixelada_29: 2544237467085092440
+      Plataforma de tierra pixelada_3: 374759160154786271
+      Plataforma de tierra pixelada_30: 60972954690137036
+      Plataforma de tierra pixelada_31: -5598912230144596655
+      Plataforma de tierra pixelada_32: -6449781188333040805
+      Plataforma de tierra pixelada_33: 4075005661734314443
+      Plataforma de tierra pixelada_34: -5160683104506600838
+      Plataforma de tierra pixelada_35: -2792315925056047255
+      Plataforma de tierra pixelada_36: 2959240217667021804
+      Plataforma de tierra pixelada_37: 5388915648320302726
+      Plataforma de tierra pixelada_38: 7034006750098216567
+      Plataforma de tierra pixelada_39: -8100216318412683783
+      Plataforma de tierra pixelada_4: -8185228450250366669
+      Plataforma de tierra pixelada_40: -5904667042853097470
+      Plataforma de tierra pixelada_41: -7432682066486828986
+      Plataforma de tierra pixelada_42: -7546711814125764122
+      Plataforma de tierra pixelada_43: -7902599714800975968
+      Plataforma de tierra pixelada_44: -4770758440916086781
+      Plataforma de tierra pixelada_45: -8829111500109088941
+      Plataforma de tierra pixelada_46: -2693532840907312353
+      Plataforma de tierra pixelada_47: 6619276019837661481
+      Plataforma de tierra pixelada_48: -7659003316116566392
+      Plataforma de tierra pixelada_49: -7315428894609844675
+      Plataforma de tierra pixelada_5: -2235702518518645746
+      Plataforma de tierra pixelada_50: 8313624282249322658
+      Plataforma de tierra pixelada_51: -1034551234681964803
+      Plataforma de tierra pixelada_6: -5885199360910361964
+      Plataforma de tierra pixelada_7: 6642016300225147958
+      Plataforma de tierra pixelada_8: 7524991450692078126
+      Plataforma de tierra pixelada_9: 2147085790265478490
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
