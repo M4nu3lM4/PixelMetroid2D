@@ -401,6 +401,6 @@ public class MovimientoJugador : MonoBehaviour
     public void RebotarJugador()
     {
         fisica.linearVelocity = new Vector2(fisica.linearVelocity.x,0);
-        fisica.AddForce(Vector2.up * fuerzaImpulso, ForceMode2D.Impulse);
+        fisica.AddForce(Vector2.up * (fuerzaImpulso - 4), ForceMode2D.Impulse);
     }
 }
