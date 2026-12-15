@@ -14,6 +14,7 @@ public class ControlEnemigoHorizontal : MonoBehaviour
     [SerializeField] private SpriteRenderer sprite;
     [SerializeField] private float tolerancia = 0.1f;
 
+
     private bool haciaFinal = true;
 
     public float distancia = 4f;
@@ -22,6 +23,7 @@ public class ControlEnemigoHorizontal : MonoBehaviour
     {
         fisica = GetComponent<Rigidbody2D>();
         colisionador = GetComponent<Collider2D>();
+        
     }
 
     void Start()
@@ -74,4 +76,5 @@ public class ControlEnemigoHorizontal : MonoBehaviour
         }
 
     }
+
 }
