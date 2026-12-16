@@ -3,56 +3,93 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class ControlEnemigoHorizontal : MonoBehaviour
 {
+    [Header("Movimiento")]
+
     public float velocidad = 2f;
 
     public Vector2 posicionFinal;
+
     private Vector2 posicionInicial;
 
-    private Rigidbody2D fisica;
-    private Collider2D colisionador;
+    private bool movimientoHaciaArriba = true;
 
-    [SerializeField] private SpriteRenderer sprite;
     [SerializeField] private float tolerancia = 0.1f;
 
+    private SpriteRenderer renderizador;
 
-    private bool haciaFinal = true;
+    private Animator animador;
 
-    public float distancia = 4f;
+    private Rigidbody2D fisica;
+
+    private Collider2D colisionador;
 
     private void Awake()
     {
         fisica = GetComponent<Rigidbody2D>();
+        renderizador = GetComponent<SpriteRenderer>();
         colisionador = GetComponent<Collider2D>();
-        
     }
 
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         posicionInicial = fisica.position;
-        posicionFinal = posicionInicial + Vector2.left * distancia;
     }
 
+    // Update is called once per frame
     private void FixedUpdate()
     {
-        float objetivoX = haciaFinal ? posicionFinal.x : posicionInicial.x;
 
-        // Al llegar a la esquina, cambia de sentido
-        if (Mathf.Abs(fisica.position.x - objetivoX) <= tolerancia)
+
+        if (velocidad <= 0f)
+            return;
+
+        //if (movimientoHaciaArriba)
+        //{
+        //posicionObjetivo = posicionFinal;
+        //}
+        //else
+        //{
+        //posicionObjetivo = posicionInicial;
+        //}
+
+        Vector2 posicionObjetivo = movimientoHaciaArriba ? posicionFinal : posicionInicial;
+
+
+        if (Vector2.Distance(fisica.position, posicionObjetivo) <= tolerancia)
         {
-            haciaFinal = !haciaFinal;
-            objetivoX = haciaFinal ? posicionFinal.x : posicionInicial.x;
+            //if (movimientoHaciaArriba)
+            //{
+            //movimientoHaciaArriba = false;
+            //posicionObjetivo = posicionInicial;
+            //}
+            //else
+            //{
+            //movimientoHaciaArriba = true;
+            //posicionObjetivo = posicionFinal;
+            //}
+
+            movimientoHaciaArriba = !movimientoHaciaArriba;
+            posicionObjetivo = movimientoHaciaArriba ? posicionFinal : posicionInicial;
+            Debug.Log("Posicion objetivo: " + posicionObjetivo);
+
         }
+        OrientarSprite(posicionObjetivo);
 
-        // +1 si el objetivo está a la derecha, -1 si está a la izquierda
-        float direccion = Mathf.Sign(objetivoX - fisica.position.x);
+        fisica.MovePosition(Vector2.MoveTowards(fisica.position, posicionObjetivo, velocidad * Time.fixedDeltaTime));
+    }
 
-        // Solo cambio la X; la Y la controla la gravedad
-        fisica.linearVelocity = new Vector2(direccion * velocidad, fisica.linearVelocity.y);
-
-        // Girar el sprite (si mira hacia atrás, cambia < por >)
-        if (sprite != null)
+    private void OrientarSprite(Vector2 objetivo)
+    {
+        if (renderizador == null) return;
+        if (objetivo.x > fisica.position.x)
         {
-            sprite.flipX = direccion > 0f;
+            renderizador.flipX = true;
+        }
+        else if (objetivo.x < fisica.position.x)
+        {
+            renderizador.flipX = false;
         }
     }
 
@@ -76,5 +113,6 @@ public class ControlEnemigoHorizontal : MonoBehaviour
         }
 
     }
+
 
 }
