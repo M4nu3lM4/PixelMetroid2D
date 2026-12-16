@@ -1861,7 +1861,7 @@ MonoBehaviour:
   vidas: 3
   segundosInvulnerable: 1
   tiempoEmpleado: 0
-  tiempoLimiteNivel: 240
+  tiempoLimiteNivel: 300
   canvasInterfaz: {fileID: 952780254}
   saltoSonido: {fileID: 8300000, guid: bcbaaabcca09fe04fba3401dfa34a33a, type: 3}
   golpesSonido: {fileID: 8300000, guid: 707b6eccb96e60a4fbee6cb7181600f6, type: 3}
@@ -1900,13 +1900,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.157
   m_Pitch: 1
   Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 253
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -10730,7 +10730,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3d40b0308c0825e4ca55ee196eb35e59, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlataformasIntermitentes
-  tiempoVisible: 1
+  tiempoVisible: 1.5
   tiempoOculta: 1
   retraso: 0
 --- !u!483693784 &1090720697
@@ -11523,13 +11523,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 8fb29bc721bdedb41b8bc244e5f70748, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.817
+  m_Volume: 0.087
   m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 154
+  Priority: 218
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -14805,7 +14805,7 @@ PrefabInstance:
     - target: {fileID: 8998430077708446601, guid: 6b81376c6572ea449a83f1a2b64ee020,
         type: 3}
       propertyPath: posicionFinal.x
-      value: 1.4
+      value: 16.6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
